@@ -1,5 +1,5 @@
 import { SVGProps } from "react";
-
+//nnnnnn
 export function Scribble({ color, ...props }: SVGProps<SVGSVGElement>) {
   return (
     <svg

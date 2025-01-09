@@ -4,7 +4,7 @@ import { ImageField } from "@prismicio/client";
 import { PrismicNextImage } from "@prismicio/next";
 import clsx from "clsx";
 import React, { useEffect, useRef } from "react";
-
+//nnnnnn
 type Props = {
   foregroundImage: ImageField;
   backgroundImage: ImageField;
@@ -51,7 +51,9 @@ export function ParallaxImage({
         backgroundRef.current.style.transform = `translate(${newX}px, ${newY}px)`;
       }
       if (foregroundRef.current) {
-        foregroundRef.current.style.transform = `translate(${newX * 2.5}px, ${newY * 2.5}px)`;
+        foregroundRef.current.style.transform = `translate(${newX * 2.5}px, ${
+          newY * 2.5
+        }px)`;
       }
 
       requestAnimationFrame(animationFrame);

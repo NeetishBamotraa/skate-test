@@ -3,7 +3,7 @@ import { Content } from "@prismicio/client";
 import { PrismicNextImage } from "@prismicio/next";
 import { SkaterScribble } from "./SkaterScribble";
 import clsx from "clsx";
-
+//nnnnnn
 type Props = {
   skater: Content.SkaterDocument;
   index: number;

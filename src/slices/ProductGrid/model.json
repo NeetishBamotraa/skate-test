@@ -41,9 +41,7 @@
                 "config": {
                   "label": "Skateboard",
                   "select": "document",
-                  "customtypes": [
-                    "skateboard"
-                  ]
+                  "customtypes": ["skateboard"]
                 }
               }
             }

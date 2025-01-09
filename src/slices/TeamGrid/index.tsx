@@ -6,7 +6,7 @@ import { PrismicText, SliceComponentProps } from "@prismicio/react";
 import React from "react";
 import { Skater } from "./Skater";
 import { SlideIn } from "@/components/SlideIn";
-
+//nnnnnn
 /**
  * Props for `TeamGrid`.
  */
